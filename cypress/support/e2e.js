@@ -1,0 +1,21 @@
+
+import './commands';
+import './global-cadastro';
+import './validadados-cadastro';
+import './alterar-dados';
+
+
+beforeEach(() => {
+    cy.clearCookies();
+    cy.clearLocalStorage();
+    cy.visit('/');
+    cy.waitForLoad()
+  });
+
+  Cypress.on('uncaught:exception', (err, runnable) => {
+   
+    return false;
+  });
+
+  
+  

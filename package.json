@@ -1,0 +1,20 @@
+{
+  "name": "automacaoopea",
+  "version": "1.0.0",
+  "description": "Projeto de automatizado opea",
+  "main": "index.js",
+  "author": "Janaina Juvino",
+  "license": "MIT",
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open",
+    "cy:chromevideo": "cypress run --headed --browser chrome",
+    "cy:electronvideo": "cypress run --headed --browser electron",
+    "cy:edgevideo": "cypress run --headed --browser edge"
+  
+  },
+  "devDependencies": {
+    "cypress": "^13.12.0",
+    "cypress-plugin-api": "^2.6.1"
+  }
+}
